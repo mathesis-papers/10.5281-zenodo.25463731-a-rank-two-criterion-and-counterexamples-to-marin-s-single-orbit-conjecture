@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:marin-conjecture-8-1:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "f27b89acdf92c31cde44f94a761656b3b1539c04",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f27b89acdf92c31cde44f94a761656b3b1539c04/D5/S3/Geometry/NewtonPolytopes/TwistedSchurSingleOrbitRefutation.lean#L691"
+      },
+      "lineage": "collected:marin-conjecture-8-1:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "marin-conjecture-8-1",
+      "scope": "in_scope",
+      "statement": "Suppose $r=2$, all classes occur and the four $C_i$ are distinct.\nLet $P_*$ select the two largest sums. Then $\\Phi=\\Phi_{t,2}(\\beta)$\nis nonzero and, for $u\\ge v\\ge0$,\n\\begin{equation}\n h_\\Phi(u,v)=\\max_P(ux_P+vy_P)-(t+3)u-(t+1)v.\n\\end{equation}\nEvery vertex coefficient of $\\Phi$ is $\\pm1$. Its polygon is a single\norbit hull if and only if $x_{P_*}=\\max_P x_P$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A rank-two criterion and counterexamples to Marín’s single-orbit conjecture for twisted Schur polynomials",
+      "toolchain": null,
+      "version": 1,
+      "work": "marin-conjecture-8-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:marin-conjecture-8-1:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "f27b89acdf92c31cde44f94a761656b3b1539c04",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f27b89acdf92c31cde44f94a761656b3b1539c04/D5/S3/Geometry/NewtonPolytopes/TwistedSchurSingleOrbitRefutation.lean#L691"
+      },
+      "lineage": "collected:marin-conjecture-8-1:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "marin-conjecture-8-1",
+      "scope": "in_scope",
+      "statement": "Let $t=3$, $r=2$ and $b=(10,9,5,4,2,1,0)$. For positive integers $s$,\n$\\Phi_{3,2}(sb)$ vanishes exactly when $3\\mid s$. Otherwise its Newton\npolygon has exactly two dominant vertices\n\\[\n (10s-6,4s-4),\\qquad (9s-6,7s-4).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A rank-two criterion and counterexamples to Marín’s single-orbit conjecture for twisted Schur polynomials",
+      "toolchain": null,
+      "version": 1,
+      "work": "marin-conjecture-8-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:marin-conjecture-8-1:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "f27b89acdf92c31cde44f94a761656b3b1539c04",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f27b89acdf92c31cde44f94a761656b3b1539c04/D5/S3/Geometry/NewtonPolytopes/TwistedSchurSingleOrbitRefutation.lean#L691"
+      },
+      "lineage": "collected:marin-conjecture-8-1:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "marin-conjecture-8-1",
+      "scope": "in_scope",
+      "statement": "In any rank suppose all classes occur and the $r$th largest $C_i$\nexceeds the $(r+1)$st. Then the weight maximizing a generic strictly\ndominant direction sufficiently close to $(1,\\dots,1)$ has folded\ncoefficient $\\pm1$. In particular, whenever a greatest weight exists,\nit satisfies Mar\\'in's extremal primitivity assertion\n\\cite[Conjecture~8.2, p.~50]{marin} in the range of his character\nexpansions. This includes odd $t\\ge3$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A rank-two criterion and counterexamples to Marín’s single-orbit conjecture for twisted Schur polynomials",
+      "toolchain": null,
+      "version": 1,
+      "work": "marin-conjecture-8-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:marin-conjecture-8-1:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "f27b89acdf92c31cde44f94a761656b3b1539c04",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f27b89acdf92c31cde44f94a761656b3b1539c04/D5/S3/Geometry/NewtonPolytopes/TwistedSchurSingleOrbitRefutation.lean#L691"
+      },
+      "lineage": "collected:marin-conjecture-8-1:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "marin-conjecture-8-1",
+      "scope": "in_scope",
+      "statement": "For odd $t\\ge3$ in the setting of\n\\cite[Conjecture~5.15, p.~28]{marin}, if the greatest individual\ntop is attained by a unique summand $\\Lambda_*$, its restriction\nmultiplicity $a^B_{\\Lambda_*}$ is one.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A rank-two criterion and counterexamples to Marín’s single-orbit conjecture for twisted Schur polynomials",
+      "toolchain": null,
+      "version": 1,
+      "work": "marin-conjecture-8-1"
+    }
+  ]
+}

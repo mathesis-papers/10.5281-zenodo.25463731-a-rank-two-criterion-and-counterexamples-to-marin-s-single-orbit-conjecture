@@ -1,0 +1,298 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A rank-two criterion and counterexamples to Marin's single-orbit conjecture for twisted Schur polynomials},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Twisted Schur polynomials; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A rank-two criterion and counterexamples to Mar\'in's single-orbit conjecture for twisted Schur polynomials}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Two dominant vertices refute Mar\'in's single-orbit conjecture
+(arXiv:2608.18302v2, \S8, Conjecture~8.1, p.~49) for three roots of unity
+and two reciprocal pairs. We give a necessary and sufficient test for a
+single orbit with two pairs whenever the sums of consecutive exponents
+within residue classes are distinct. This includes every odd order.
+Six choices determine the whole Newton polygon, and every vertex
+coefficient is a sign. In arbitrary rank a gap between the two middle sums
+implies primitivity whenever there is a greatest weight.
+\end{abstract}
+
+\section{A test for a single orbit}
+Can the exponent that maximizes a linear functional change as the
+functional moves inside a Weyl chamber? For the twisted Schur polynomials
+of Mar\'in it can. With two reciprocal pairs we show how to decide this
+by comparing the largest first coordinate with the first coordinate at
+maximum total degree. Mar\'in's increment rule
+\cite[Theorem~8.17, pp.~48--49]{companion} gives the latter when the
+middle increments differ. The issue away from total degree is whether
+different choices of columns cancel at the same exponent.
+
+For integers $t,r\ge1$, set $n=t+2r$, $\zeta=\exp(2\pi i/t)$, and
+\[
+ X=(1,\zeta,\ldots,\zeta^{t-1},z_1,z_1^{-1},\ldots,z_r,z_r^{-1}).
+\]
+For a strictly decreasing $n$-tuple $\beta$ of integers ending in zero, let
+$N_\beta=\det(X_i^{\beta_j})_{i,j=1}^n$ and $\delta=(n-1,\ldots,0)$.
+Mar\'in's twisted Schur polynomial is
+$\Phi_{t,r}(\beta)=N_\beta/N_\delta$ \cite[\S1.1, eq.~(1)]{marin}.
+The alphabet entries are distinct as Laurent monomials with complex coefficients,
+so the Vandermonde denominator is nonzero. The ordinary alternant formula for
+the Schur polynomial of partition $\beta-\delta$ shows that the quotient is
+a Laurent polynomial after specialization.
+
+Write $W(C_r)$ for the group of signed coordinate permutations, and
+$\operatorname{Newt}(F)$ for the convex hull of the exponents with nonzero
+coefficient in a nonzero Laurent polynomial~$F$.
+Call a vector dominant if its coordinates decrease weakly to a
+nonnegative last coordinate. In Mar\'in's folded character expansion
+write $A_\mu$ for the coefficient at dominant weight $\mu$
+\cite[\S8, p.~49]{marin}. Conjecture~8.1 states
+\begin{quote}
+If $\Phi_{t,r}\ne0$ then $\{\mu:A_\mu\ne0\}$ has a unique maximal
+element $\mu_{\max}$ for the Weyl majorisation order
+$\mu\preceq\mu'\iff\mu\in\operatorname{conv}(W(C_r)\mu')$;
+equivalently, $\operatorname{Newt}(\Phi_{t,r})$ is the orbit polytope
+$\operatorname{conv}(W(C_r)\mu_{\max})$.
+\end{quote}
+
+Assume each residue modulo $t$ occurs in $\beta$. In each class
+$c_1>\dots>c_m$ take the adjacent pairs $(c_j,c_{j+1})$.
+Index all these pairs as $(H_i,L_i)$, $1\le i\le 2r$, and put
+$C_i=H_i+L_i$. These are the increments of \cite[eq.~(34)]{companion}.
+They decrease strictly in each class. For odd $t$ they are all distinct,
+since each sum is congruent to twice its class modulo $t$.
+
+For $r=2$ and each two-element subset $P$ of $\{1,2,3,4\}$ put
+\[
+ x_P=\max_{i\in P}H_i-\min_{j\notin P}L_j,\qquad
+ y_P=\min_{i\in P}H_i-\max_{j\notin P}L_j.
+\]
+Write $h_F(w)=\max_{\alpha\in\operatorname{Newt}(F)}w\cdot\alpha$.
+
+\begin{theorem}\label{test}
+Suppose $r=2$, all classes occur and the four $C_i$ are distinct.
+Let $P_*$ select the two largest sums. Then $\Phi=\Phi_{t,2}(\beta)$
+is nonzero and, for $u\ge v\ge0$,
+\begin{equation}\label{support}
+ h_\Phi(u,v)=\max_P(ux_P+vy_P)-(t+3)u-(t+1)v.
+\end{equation}
+Every vertex coefficient of $\Phi$ is $\pm1$. Its polygon is a single
+orbit hull if and only if $x_{P_*}=\max_P x_P$.
+\end{theorem}
+
+\section{Why the maxima survive}
+In the expansion along the $t$ frozen rows, a minor vanishes unless it
+uses one exponent in each class. Otherwise it is, up to sign, the same
+nonzero Fourier determinant $V=\det(\zeta^{ij})_{0\le i,j<t}$
+\cite[Lemma~8.13, eq.~(29)]{companion}. In particular a missing class
+forces vanishing. The following calculation works in every rank.
+
+\paragraph{Assignments.}
+Fix $w_1>\dots>w_r>0$. For the largest weight before cancellation
+assign the exponents to free rows of weights $w_j,-w_j$ and one frozen
+position of weight zero per class. Within each class positive rows must
+take the largest entries, followed by the frozen entry and then the
+negative rows. Any inversion improves the weight on exchange.
+Thus if $k$ entries go to positive rows, the class contributes
+$c_1,\dots,c_k$ there and $c_{k+2},\dots,c_m$ to negative rows.
+
+Equivalently assign the $2r$ adjacent pairs bijectively to the free rows.
+Pair $i$ contributes $w_jH_i$ in a positive row or $-w_jL_i$ in a
+negative row. We may optimize without further restrictions. Indeed,
+if an earlier pair in a class goes to a negative row and a later pair to
+a positive row, swapping them improves both contributions. Hence every
+optimum selects an initial segment in each class for the positive rows,
+recovering exactly the assignments above with $c_{k+1}$ frozen.
+For fixed positive subset $P$ the best order is unique by rearrangement,
+with the $H_i$ decreasing and the remaining $L_i$ increasing in order
+of decreasing $w_j$. A unique optimal assignment therefore gives a
+coefficient $\pm V$ in $N_\beta$.
+
+\paragraph{Division.}
+For $N_\delta$ the unconstrained optimum uses the $r$ largest and $r$
+smallest exponents on the free rows in opposite orders. The remaining
+$t$ consecutive exponents represent all classes, so the optimum is
+attained uniquely with coefficient $\pm V$. Its exponent is
+$d=(n-1,n-3,\dots,n-2r+1)$, in agreement with
+\cite[Proposition~7.1]{marin}. In $N_\beta=N_\delta\Phi$ the terms of
+greatest weight multiply without vanishing, since Laurent polynomials
+form a domain. Thus a unique numerator optimum gives a quotient term of
+coefficient $\pm1$ with exponent shifted by $-d$. This subtraction works
+direction by direction even when the single vertex in
+\cite[eq.~(26), Remark~8.4]{marin} does not exist.
+
+\begin{proof}[Proof of Theorem~\ref{test}]
+Take $u>v>0$ with $u/v$ irrational. The best weight for $P$ is
+$ux_P+vy_P$. If two choices tie, their two coordinates agree, hence so
+do their sums
+\[
+ x_P+y_P=\sum_{i\in P}C_i-\sum_i L_i.
+\]
+Choices sharing one index cannot tie since the $C_i$ are distinct.
+It remains to exclude complementary optima.
+
+Label the positive indices $a,b$ with $H_a>H_b$, and the negative
+indices $c,d$ with $L_c<L_d$. Swapping the two rows of absolute
+weight $v$ gives $C_b>C_d$ by optimality and distinctness.
+In the complementary optimum let $(i,j)$ be the positive and negative
+indices at absolute weight $u$. There are four possibilities.
+\begin{itemize}
+\item If $(i,j)=(c,a)$, equality $H_a-L_c=H_c-L_a$ gives $C_a=C_c$.
+\item If $(i,j)=(d,b)$, swapping the other two rows gives $C_c>C_a$.
+Here $H_d>H_c$ and $L_b<L_a$, so $C_d>C_c$ and $C_a>C_b$.
+\item If $(i,j)=(c,b)$, the same swap gives $C_d>C_a$, and
+$L_b<L_a$ gives $C_a>C_b$.
+\item If $(i,j)=(d,a)$, it gives $C_c>C_b$, and $H_d>H_c$ gives $C_d>C_c$.
+\end{itemize}
+Each case contradicts distinctness or $C_b>C_d$. Thus the optimum is
+unique. Division gives \eqref{support} on a dense set, and continuity
+gives the boundary as well. Signed permutations preserve $\Phi$ by
+permuting the alphabet. Every vertex is exposed on an open set of
+directions, which after such a permutation contains a direction just
+treated. This proves the coefficient assertion.
+
+The sum $x_P+y_P$ is uniquely largest at $P_*$. Since
+$ux+vy=(u-v)x+v(x+y)$, the same choice works throughout the chamber
+exactly when it also maximizes $x$. Otherwise the maximizing linear
+form changes between the two boundary rays. A signed-permutation-invariant polygon is an orbit hull exactly when its support is linear
+on the chamber. Indeed an orbit has its dominant point maximizing
+there by rearrangement, and conversely a linear support has gradient
+equal to a maximizing vertex in the interior, necessarily dominant.
+Symmetry then gives the support of its orbit hull in every direction.
+\end{proof}
+
+\section{The counterexample and its dilations}
+\begin{corollary}\label{family}
+Let $t=3$, $r=2$ and $b=(10,9,5,4,2,1,0)$. For positive integers $s$,
+$\Phi_{3,2}(sb)$ vanishes exactly when $3\mid s$. Otherwise its Newton
+polygon has exactly two dominant vertices
+\[
+ (10s-6,4s-4),\qquad (9s-6,7s-4).
+\]
+\end{corollary}
+\begin{proof}
+The vanishing assertion follows from \cite[Corollary~8.22, p.~49]{companion}.
+Indeed the frozen rows coincide if $3\mid s$. Otherwise multiplication
+by $s$ permutes the classes, so all adjacent pairs scale by $s$.
+At $s=1$ they are $(9,0),(10,4),(4,1),(5,2)$ in that order. For
+$P=12,13,14,23,24,34$ respectively the six vectors $(x_P,y_P)$ are
+\[
+ (9,7),\quad(7,0),\quad(8,1),\quad(10,2),\quad(10,4),\quad(5,0).
+\]
+The first and fifth suffice in \eqref{support}. Subtracting $(6,4)$
+after scaling gives the two displayed points, with the first exposed
+for $u>3v>0$ and the second for $v<u<3v$. Both are dominant, so the
+polygon is the convex hull of their two signed-permutation orbits.
+\end{proof}
+At $s=1$ the points $(4,0)$ and $(3,3)$ are incomparable. The largest
+exponent $10$ is one beyond the bound $9$ tested at $(3,2)$ in
+\cite[Observation~5.38, p.~45]{marin}.
+
+\section{Extremal coefficients}
+In the even case the folded basis consists of type $C_r$ characters.
+In the odd case take the type $D_r$ character of highest weight $\mu$
+together with its mate of opposite last coordinate when $\mu_r>0$,
+counting the pair with their common coefficient
+\cite[Remark~5.11 and \S8]{marin}. For strictly decreasing positive
+$w$, the leading monomial of this basis element is $z^\mu$ with
+coefficient one. Indeed the highest weight has multiplicity one and
+subtracting any positive root lowers the pairing with $w$.
+The opposite chirality starts strictly lower. In rank one the same
+statement follows directly for the two torus monomials.
+
+\begin{corollary}\label{unit}
+In any rank suppose all classes occur and the $r$th largest $C_i$
+exceeds the $(r+1)$st. Then the weight maximizing a generic strictly
+dominant direction sufficiently close to $(1,\dots,1)$ has folded
+coefficient $\pm1$. In particular, whenever a greatest weight exists,
+it satisfies Mar\'in's extremal primitivity assertion
+\cite[Conjecture~8.2, p.~50]{marin} in the range of his character
+expansions. This includes odd $t\ge3$.
+\end{corollary}
+\begin{proof}
+At equal weights the score of any positive subset is
+$\sum_{i\in P}C_i-\sum_iL_i$. The gap selects a unique subset,
+the $r$ largest sums, as in \cite[Theorem~8.17]{companion}.
+The strict advantage over all other subsets persists nearby.
+Strictly decreasing weights then fix both orders uniquely.
+By the assignment and division arguments the exposed coefficient
+is a sign. Choose the direction off all ties between distinct
+highest weights. By the preceding leading-term property this
+coefficient equals the maximizing $A_\mu$. A greatest weight
+maximizes every such direction by orbit containment. By
+\cite[Theorem~6.1 and \S8]{marin} its class in the relevant
+rank-one sector is $A_\mu[0]$, as required.
+\end{proof}
+
+\begin{corollary}\label{multiplicity}
+For odd $t\ge3$ in the setting of
+\cite[Conjecture~5.15, p.~28]{marin}, if the greatest individual
+top is attained by a unique summand $\Lambda_*$, its restriction
+multiplicity $a^B_{\Lambda_*}$ is one.
+\end{corollary}
+\begin{proof}
+Write $A_\mu=\sum_\Lambda a^B_\Lambda c(\Lambda,\mu)$ as in
+\cite[eq.~(16)]{marin}, omitting zero summands. Each summand has
+a simultaneous top for all strictly dominant positive directions.
+Indeed, in \cite[eq.~(20), p.~25]{marin} its character is multiplied by
+$\prod_j(z_j^{t/2}-z_j^{-t/2})$. On the right,
+\cite[Proposition~5.10(iv),(v)]{marin} gives a unique leading
+alternant index with coefficient a sign. Passing from the doubled
+index to the highest weight halves it and subtracts the common
+half-sum of positive roots. The character leading-term property
+and division by the displayed product therefore give a fixed top
+with coefficient a sign on the left before multiplication.
+Consequently the unique greatest top survives in $\Phi$ with
+coefficient $\pm a^B_{\Lambda_*}$, since all other summands start
+strictly lower. Nonvanishing forces every residue to occur, so
+Corollary~\ref{unit} gives the claim by positivity of the multiplicity.
+\end{proof}
+For a shared greatest top the same reasoning bounds its signed sum
+by one in absolute value. Since signs disappear modulo two, the sum
+vanishes exactly when the total multiplicity at that top is even.
+Thus \cite[Conjecture~5.14]{marin} reduces to proving this parity.
+
+\paragraph{Verification.}
+The pinned Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/f27b89acdf92c31cde44f94a761656b3b1539c04/D5/S3/Geometry/NewtonPolytopes/TwistedSchurSingleOrbitRefutation.lean#L691}{\texttt{TwistedSchurSingleOrbitRefutation.result}}
+proves the negation of the universal single-orbit assertion with the literal
+alternant quotient of Corollary~\ref{family} at $s=1$. The criterion, full polygons and coefficient
+results are proved above. The accompanying integer calculation checks
+finite instances by determinant expansion.
+
+\begin{thebibliography}{9}
+\bibitem{marin} C. Mar\'in,
+\emph{Schur polynomials twisted by roots of unity and reciprocal pairs:
+torsion filters, fusion quotients, and total unimodularity at odd order},
+arXiv:2608.18302v2 (20 August 2026).
+\url{https://arxiv.org/abs/2608.18302v2}.
+\bibitem{companion} C. Mar\'in,
+\emph{Schur polynomials twisted by roots of unity and reciprocal pairs:
+exactly three factors, and where they vanish},
+arXiv:2608.09619v3 (21 August 2026).
+\url{https://arxiv.org/abs/2608.09619v3}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

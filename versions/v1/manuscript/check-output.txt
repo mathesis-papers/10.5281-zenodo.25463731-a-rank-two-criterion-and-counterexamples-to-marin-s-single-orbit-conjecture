@@ -1,0 +1,12 @@
+t=2, beta_1 <= 12, all classes present and sums distinct, 588 hulls verified, 4 with multiple vertex orbits.
+t=3, beta_1 <= 12, all classes present and sums distinct, 868 hulls verified, 16 with multiple vertex orbits.
+t=4, beta_1 <= 12, all classes present and sums distinct, 497 hulls verified, 6 with multiple vertex orbits.
+t=5, beta_1 <= 12, all classes present and sums distinct, 388 hulls verified, 20 with multiple vertex orbits.
+All 12 entries of the residue-triple table agree.
+Seed quotient: 33 nonzero coefficients; exact alternant identity and all three hulls agree.
+s=1: exact numerator dilation and 5 support values agree with (4, 0), (3, 3).
+s=2: exact numerator dilation and 5 support values agree with (14, 4), (12, 10).
+s=3: numerator is zero.
+s=4: exact numerator dilation and 5 support values agree with (34, 12), (30, 24).
+s=7: exact numerator dilation and 5 support values agree with (64, 24), (57, 45).
+The uniform family is covered by the written proof in the scaling corollary.

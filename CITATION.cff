@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A rank-two criterion and counterexamples to Marín’s single-orbit conjecture for twisted Schur polynomials"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/marin-conjecture-8-1?version=1"
+license: "CC-BY-4.0"

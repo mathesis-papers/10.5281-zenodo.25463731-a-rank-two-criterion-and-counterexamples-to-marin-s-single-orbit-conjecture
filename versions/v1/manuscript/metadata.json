@@ -1,0 +1,23 @@
+{
+  "id": "marin-conjecture-8-1",
+  "revision": 1,
+  "problem_ids": [
+    "marin-conjecture-8-1"
+  ],
+  "topic": "Marín's Conjecture 8.1 on the Newton polytopes of Schur polynomials twisted by roots of unity and reciprocal pairs",
+  "title": "A rank-two criterion and counterexamples to Marín’s single-orbit conjecture for twisted Schur polynomials",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Two dominant vertices refute Marín’s single-orbit conjecture (arXiv:2608.18302v2, §8, Conjecture 8.1, p. 49) for three roots of unity and two reciprocal pairs. We give a necessary and sufficient test for a single orbit with two pairs whenever the sums of consecutive exponents within residue classes are distinct. This includes every odd order. Six choices determine the whole Newton polygon, and every vertex coefficient is a sign. In arbitrary rank a gap between the two middle sums implies primitivity whenever there is a greatest weight.",
+  "summary": "TwistedSchurSingleOrbitRefutation.result proves the negation of the single-orbit claim using the seed. The written proofs give the rank-two test, the family of counterexamples, and extremal coefficient and multiplicity results. Integer determinant expansions check finite cases.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/f27b89acdf92c31cde44f94a761656b3b1539c04/D5/S3/Geometry/NewtonPolytopes/TwistedSchurSingleOrbitRefutation.lean#L691"
+}
