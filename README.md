@@ -5,13 +5,15 @@
 Two dominant vertices refute Marín’s single-orbit conjecture (arXiv:2608.18302v2, §8, Conjecture 8.1, p. 49) for three roots of unity and two reciprocal pairs. We give a necessary and sufficient test for a single orbit with two pairs whenever the sums of consecutive exponents within residue classes are distinct. This includes every odd order. Six choices determine the whole Newton polygon, and every vertex coefficient is a sign. In arbitrary rank a gap between the two middle sums implies primitivity whenever there is a greatest weight.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25463732](https://doi.org/10.5281/zenodo.25463732)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25463731](https://doi.org/10.5281/zenodo.25463731)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [marin-conjecture-8-1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/marin-conjecture-8-1?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A rank-two criterion and counterexamples to Marín’s single-orbit conjecture for twisted Schur polynomials. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/marin-conjecture-8-1?version=1
+Haobo Ma, Wenlin Zhang (2026). A rank-two criterion and counterexamples to Marín’s single-orbit conjecture for twisted Schur polynomials. Mathesis, version 1. https://doi.org/10.5281/zenodo.25463732
 
 ## Statement progress
 
